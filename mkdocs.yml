@@ -1,4 +1,4 @@
-site_name: Tabletop Simulator Knowledge&nbsp;Base (unofficial 2.0)
+site_name: Tabletop Simulator Knowledge&nbsp;Base (Unofficial 2.0)
 theme:
   name: 'material'
   palette:
@@ -13,6 +13,10 @@ extra_css:
   - css/table.css
   - css/type_icons.css
   - css/player_color_table.css
+  - css/unofficial.css
+
+hooks:
+  - fork_hooks.py
 
 markdown_extensions:
   - admonition

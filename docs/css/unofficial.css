@@ -1,0 +1,13 @@
+/* Fork-only: a watermark on every page, so no one mistakes this copy for the official docs. */
+body::after {
+  content: "";
+  position: fixed;
+  top: 0;
+  right: 0;
+  bottom: 0;
+  left: 0;
+  z-index: 100;
+  pointer-events: none;
+  background-repeat: repeat;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='460' height='300'%3E%3Ctext x='230' y='150' text-anchor='middle' dominant-baseline='middle' transform='rotate(-30 230 150)' font-family='Roboto, Arial, sans-serif' font-size='42' font-weight='700' letter-spacing='4' fill='rgba(211, 47, 47, 0.11)'%3EUNOFFICIAL 2.0%3C/text%3E%3C/svg%3E");
+}
