@@ -14,8 +14,8 @@ For Use With | Recommended Resolution
 -- | --
 Custom Background | 4096x2048
 Custom Board | Any, the board is re-scaled based on the image used.
-Custom Deck (Square) | 4096×4096 *(see [Templates](#templates))*
-Custom Deck (Rectangle) | 4096×(whatever height fits) *(see [Templates](#templates))*
+Custom Deck (Square) | 4096├ù4096 *(see [Templates](#templates))*
+Custom Deck (Rectangle) | 4096├ù(whatever height fits) *(see [Templates](#templates))*
 Custom Dice | *(see [Templates](#templates))*
 Custom Figurine | *(none)*
 Custom Jigsaw | *(none)*
@@ -23,7 +23,7 @@ Custom Model | Any, but it is recommended to follow the [power of two](#power-of
 Custom Tile | *(none)*
 Custom Token | *(none)*
 Custom Table (Square) | A square image (ex. 2048x2048)
-Custom Table (Rectangle) | 4400×2600
+Custom Table (Rectangle) | 4400├ù2600
 
 !!!tip "Max Resolution"
     A good general rule is to keep the dimensions of your images under 4096x4096 unless recommended otherwise.

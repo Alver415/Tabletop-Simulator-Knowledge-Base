@@ -78,17 +78,17 @@ Making custom objects allows for a lot of freedom, so here are some guidelines y
 * Triangulate all meshes/models to avoid holes.
 * Make sure the normals on your mesh are facing the right direction.
 * Set the origin point of the model to the center of mass for best physics. Objects in TTS rotate around their origin point.
-* Don’t go crazy with poly counts, use a normal map to add fine detail.
+* Don't go crazy with poly counts, use a normal map to add fine detail.
 * Keep the vertices below 25k for best results, as any higher your objects may not import and/or crash your game.
 * If you want to access additional elements for importing a Model, you might be interested in [Custom AssetBundles](custom-assetbundle.md) instead.
 
 ###Collider Tips
 
 * If you do not specify a custom mesh collider .obj, then the game will calculate a box collider to fit your object.
-* Custom mesh collider is just a way for you to have a collider that isn’t a box.
+* Custom mesh collider is just a way for you to have a collider that isn't a box.
 * Only use a custom mesh collider if a box collider will not work, due to performance.
 * Box colliders are much more optimized in the physics engine.
-* It’s best to use a simplified version of your model with less than 255 triangles. (As simple as possible)
+* It's best to use a simplified version of your model with less than 255 triangles. (As simple as possible)
 * If your model is already sufficiently low poly enough you can use the same for the Custom Mesh Collider.
 
 ###Non-Convex Tips
@@ -101,7 +101,7 @@ Making custom objects allows for a lot of freedom, so here are some guidelines y
 ###Compound Collider Tips
 
 * Compound colliders are multiple meshes inside one .obj file that create multiple colliders on a singular object.
-* Compound colliders allow you make concave shapes and get around the fact that you can’t have non-convex colliders that move.
+* Compound colliders allow you make concave shapes and get around the fact that you can't have non-convex colliders that move.
 * Break you mesh into multiple convex shapes then export them in a single .obj file to create compound colliders.
 * Non-convex should be set to false (unchecked) when using compound colliders.
 

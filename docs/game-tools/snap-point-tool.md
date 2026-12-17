@@ -62,7 +62,9 @@ If you unlock the Object after the Snap Point is attached, the Snap Point will m
 ##Moving Snap Points
 Once a snap point is placed, you are able to move it by mousing over it, holding left-click, and dragging it into position.
 
-Besides moving and rotating Rotation Snap Points, this is the only way to modify existing Snap Points.
+Left-click or right-click a snap point marker to open its tags. Right-drag over the marker to rotate the camera.
+
+Either click on a Snap Grid marker opens that grid’s settings, even when the Tools toolbar is hidden. As with a snap point, left-dragging the marker moves it.
 
 
 
@@ -70,7 +72,7 @@ Besides moving and rotating Rotation Snap Points, this is the only way to modify
 ---
 
 ##Removing Snap Points
-With the Snap-Point Tool selected, left-clicking an existing Snap Point will remove it.
+With the Snap Point tool selected, click the marker with either mouse button and choose **Delete Snap Point**. For a Snap Grid, choose **Delete** in its settings.
 
 To remove all Snap Points, click on the trash can icon in the Snap Point sub-menu. It becomes visible when selecting the Snap Point tool.
 

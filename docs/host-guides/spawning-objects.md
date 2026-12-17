@@ -20,7 +20,7 @@ Found under **Objects > Saved Objects**, this is a list of objects that have bee
 When in-game, right click on an object and click **Save Object**. Please note that this may not be available to players who join other tables due to the fact that the host is able to disable the feature.
 
 ###Using Saved Objects
-When you view your Saved Objects menu you will see your folders and objects in the root folder. You can drag and drop any individual object or just click to spawn it on the table. Click on a folder to see what’s inside that folder. You can click the 3dots icon on the folders to either delete the folder or move it into another folder.
+When you view your Saved Objects menu you will see your folders and objects in the root folder. You can drag and drop any individual object or just click to spawn it on the table. Click on a folder to see what's inside that folder. You can click the 3dots icon on the folders to either delete the folder or move it into another folder.
 
 Use the sort icon at the top to sort by name, updated, loaded or random. Folders will always remain at the top.
 

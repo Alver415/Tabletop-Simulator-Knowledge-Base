@@ -108,7 +108,7 @@ Steam Workshop uploading/downloading issues:
 * Did you get TTS as a gift and it's the only game you have? In this case, we have found that Steam restricts your account from doing certain things (including uploading to the Workshop) until you have purchased a game.
 * If you purchased TTS on another site, you may need to add funds to your wallet so Steam knows your account is legit.
 * Try deleting your remotecache.vdf from your userdata for Tabletop Simulator and restart Steam
-* Still having issues? Try looking over [this thread](http://www.berserk-games.com/forums/showthread.php?2512-Workshop-Upload-Broken&highlight=workshop) from the forums.
+* Still having issues? [Contact us](https://tabletopsimulator.com/contact).
 
 
 

@@ -19,7 +19,7 @@ There are many different options to choose from and depending on the object, the
 </center>
 
 ##Options
-Depending on the object you right click on, the Contextual Menu may show different options. You can always save the object to your Chest, tint the color of it, modify the physics, flip it over or rotate it, copy and delete it. You can also give the object a name and description. The “Name” field will show over the object as a tool tip with the description appearing if the mouse continues to hover there for over a second.
+Depending on the object you right click on, the Contextual Menu may show different options. You can always save the object to your Chest, tint the color of it, modify the physics, flip it over or rotate it, copy and delete it. You can also give the object a name and description. The "Name" field will show over the object as a tool tip with the description appearing if the mouse continues to hover there for over a second.
 
 ##Toggles
 The Toggles sub-menu allows you to change how this object interacts with the rest of the game.
@@ -45,8 +45,8 @@ The Global Contextual Menu has extra functions that can be used without clicking
 ![Camera States Context Menu](/img/context-menu/camera.png){: style="display:block; margin:0 auto;"}
 
 * **Camera Mode**: Switch between 3'rd, 1'st and top-down viewing modes. {>>Shortcut: P<<}
-* **Load Camera**: Load pre-set camera viewing angles. {>>Shortcut: Shift + 1-9<<}
-* **Save Camera**: Create a pre-set camera viewing angle. {>>Shortcut: Ctrl + 1-9<<}
+* **Load Camera**: Load a saved camera view. The default is Ctrl + Shift + number (Cmd + Shift + number on Mac).
+* **Save Camera**: Save the current camera view. The default is Ctrl + number (Cmd + number on Mac).
 * **Blindfold**: Apply/remove blindfold from yourself. {>>Shortcut: B<<}
 * **Paste**: Paste any copied object/objects.{>>Shortcut: Ctrl + V<<}
 

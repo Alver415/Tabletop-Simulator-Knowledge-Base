@@ -2,120 +2,124 @@ Saving uses [JSON serialization](https://en.wikipedia.org/wiki/JSON) for easy to
 
 If you make any mistakes when editing a save, the chat will spit out a debugging error for troubleshooting.
 
+Game Info can include an editable author and description. A save made from Workshop content can also include the source listing ID as a decimal string and its installed update time in Unix seconds. Older saves can omit all four fields. An unknown update time is omitted.
+
 ##Example JSON
 
 ```json
 {
-    “SaveName”: “JSON Example Save”,
-    “GameMode”: “None”,
-    “Date”: “2/22/2015 2:44:18 PM”,
-    “Table”: “Table_Octagon”,
-    “Sky”: “Sky_Forest”,
-    “Note”: “This is an example save demonstrating how to use the custom shader and edit physics properties.”,
-    “Rules”: “”,
-    “PlayerTurn”: “”,
-    “Grid”:
+    "SaveName": "JSON Example Save",
+    "GameMode": "None",
+    "Date": "2/22/2015 2:44:18 PM",
+    "Table": "Table_Octagon",
+    "Sky": "Sky_Forest",
+    "Note": "This is an example save demonstrating how to use the custom shader and edit physics properties.",
+    "Rules": "",
+    "PlayerTurn": "",
+    "Grid":
     {
-        “Type”: 0,
-        “Lines”: false,
-        “Snapping”: false,
-        “Offset”: false,
-        “xSize”: 2.0,
-        “ySize”: 2.0
+        "Type": 0,
+        "Lines": false,
+        "Snapping": false,
+        "Offset": false,
+        "xSize": 2.0,
+        "ySize": 2.0
     },
-    “DrawImage”: “”,
-    “ObjectStates”: [
+    "DrawImage": "",
+    "ObjectStates": [
     {
-        “Name”: “Custom_Model”,
-        “Transform”:
+        "Name": "Custom_Model",
+        "Transform":
         {
-            “posX”: -6.14662361,
-            “posY”: 1.02520883,
-            “posZ”: 0.435920656,
-            “rotX”: 8.387837E-06,
-            “rotY”: 179.991959,
-            “rotZ”: 1.49730022E-05,
-            “scaleX”: 1.0,
-            “scaleY”: 1.0,
-            “scaleZ”: 1.0
+            "posX": -6.14662361,
+            "posY": 1.02520883,
+            "posZ": 0.435920656,
+            "rotX": 8.387837E-06,
+            "rotY": 179.991959,
+            "rotZ": 1.49730022E-05,
+            "scaleX": 1.0,
+            "scaleY": 1.0,
+            "scaleZ": 1.0
         },
-        “Nickname”: “Example Chip”,
-        “Description”: “You can see how to tweak the custom shader with this example.”,
-        “ColorDiffuse”:
+        "Nickname": "Example Chip",
+        "Description": "You can see how to tweak the custom shader with this example.",
+        "ColorDiffuse":
         {
-            “r”: 0.9999999,
-            “g”: 0.9999999,
-            “b”: 0.9999999
+            "r": 0.9999999,
+            "g": 0.9999999,
+            "b": 0.9999999
         },
-        “Grid”: true,
-        “Locked”: false,
-        “CustomMesh”:
+        "Grid": true,
+        "Locked": false,
+        "CustomMesh":
         {
-            “MeshURL”: “http://pastebin.com/raw.php?i=00YWZ28Y”,
-            “DiffuseURL”: “http://www.berserk-games.com/images/TTS-Coin-Template.png”,
-            “NormalURL”: “”,
-            “ColliderURL”: “”,
-            “Convex”: true,
-            “MaterialIndex”: 1,
-            “TypeIndex”: 5,
-            “CustomShader”:
+            "MeshURL": "http://pastebin.com/raw.php?i=00YWZ28Y",
+            "DiffuseURL": "http://www.berserk-games.com/images/TTS-Coin-Template.png",
+            "NormalURL": "",
+            "ColliderURL": "",
+            "Convex": true,
+            "MaterialIndex": 1,
+            "TypeIndex": 5,
+            "CustomShader":
             {
-                “SpecularColor”:
+                "SpecularColor":
                 {
-                    “r”: 0.9,
-                    “g”: 0.9,
-                    “b”: 0.9
+                    "r": 0.9,
+                    "g": 0.9,
+                    "b": 0.9
                 },
-                “SpecularIntensity”: 0.1,
-                “SpecularSharpness”: 3.0,
-                “FresnelStrength”: 0.1
+                "SpecularIntensity": 0.1,
+                "SpecularSharpness": 3.0,
+                "FresnelStrength": 0.1
             }
         }
     },
     {
-        “Name”: “Die_20”,
-        “Transform”:
+        "Name": "Die_20",
+        "Transform":
         {
-            “posX”: 5.3177824,
-            “posY”: 1.38374138,
-            “posZ”: 0.03327445,
-            “rotX”: 10.8123074,
-            “rotY”: 0.00238325051,
-            “rotZ”: 198.000031,
-            “scaleX”: 1.0,
-            “scaleY”: 1.0,
-            “scaleZ”: 1.0
+            "posX": 5.3177824,
+            "posY": 1.38374138,
+            "posZ": 0.03327445,
+            "rotX": 10.8123074,
+            "rotY": 0.00238325051,
+            "rotZ": 198.000031,
+            "scaleX": 1.0,
+            "scaleY": 1.0,
+            "scaleZ": 1.0
         },
-        “Nickname”: “Example D20”,
-        “Description”: “You can see how to tweak the physics properties of an object with this example.”,
-        “ColorDiffuse”:
+        "Nickname": "Example D20",
+        "Description": "You can see how to tweak the physics properties of an object with this example.",
+        "ColorDiffuse":
         {
-            “r”: 0.7960843,
-            “g”: 0.0,
-            “b”: 0.0
+            "r": 0.7960843,
+            "g": 0.0,
+            "b": 0.0
         },
-        “Grid”: false,
-        “Locked”: false,
-        “MaterialIndex”: 0,
-        “PhysicsMaterial”:
+        "Grid": false,
+        "Locked": false,
+        "MaterialIndex": 0,
+        "PhysicsMaterial":
         {
-            “DynamicFriction”: 0.4,
-            “StaticFriction”: 0.4,
-            “Bounciness”: 0.0,
-            “FrictionCombine”: 0,
-            “BounceCombine”: 0
+            "DynamicFriction": 0.4,
+            "StaticFriction": 0.4,
+            "Bounciness": 0.0,
+            "FrictionCombine": 0,
+            "BounceCombine": 0
         },
-        “Rigidbody”:
+        "Rigidbody":
         {
-            “Mass”: 1.0,
-            “Drag”: 0.1,
-            “AngularDrag”: 0.1,
-            “UseGravity”: true
+            "Mass": 1.0,
+            "Drag": 0.1,
+            "AngularDrag": 0.1,
+            "UseGravity": true
         }
     }
     ]
 }
 ```
+
+For Table Builder, `Table` is `"Table_Builder"` and the top-level `TableBuilder` record stores its settings. Geometry is saved once under `TableBuilder.Geometry`; presets are authoring shortcuts and are not saved. Loading rebuilds meshes and colliders, then restores appearance, hand ownership, drawer positions and contents. Earlier development versions of the builder format are not migrated.
 
 ##Serialized Classes
 Here are the classes that are serialized:
@@ -125,12 +129,17 @@ public class SaveState //Holds a state of the game
 { 
 	public string SaveName = "";
 	public string GameMode = "";
+    public string GameAuthor;
+    public string GameDescription;
+    public string WorkshopID;
+    public uint? WorkshopUpdatedAt;
     public float Gravity = 0.5f;
     public float PlayArea = 0.5f;
 	public string Date = "";
 	public string Table = "";
     [Tag(TagType.URL)]
     public string TableURL = null; //For custom tables
+    public TableBuilderState TableBuilder; //Table Builder settings, only when Table is Table_Builder
 	public string Sky = "";
     [Tag(TagType.URL)]
     public string SkyURL = null; //For custom sky
@@ -421,6 +430,51 @@ public class HandTransformState
 {
     public string Color;
     public TransformState Transform;
+}
+
+public class TableBuilderState //Used with Table = "Table_Builder"; no meshes or colliders are saved
+{
+    public TableBuilderGeometryState Geometry = new(); //The only saved generator inputs; independent of presets
+    public float GeometryScale = 3;
+    public ColourState? FrameColor, SurfaceColor;
+    [Tag(TagType.URL)] public string SurfaceImageURL;
+    [Tag(TagType.URL)] public string FrameImageURL, FrameMetallicRoughnessURL, FrameNormalURL;
+    public int FrameFinish = 0; //0 = Walnut, 1 = Oak, 2 = Maple, 3 = Worn Wood, 4 = Custom
+    public float SurfaceRoughness = 1; //0-1
+    public float FrameSmoothness = .5f, FrameDetailIntensity = 1;
+    public float[] FramePatternOffsets; //Wood grain X/Y offsets per frame material
+    public float[] DrawerPatternOffsets; //Wood grain X/Y offsets per drawer slot
+    public int HandsAmount = 8; //1-16
+    public float HandsInset; //-20 to 20 inches from the default hand position. Negative moves outward.
+    public bool TableSizeAdjustedHands;
+    public string[] HandZoneGuids; //Owned hand zones are saved normally in ObjectStates and re-adopted by GUID
+    public bool DrawersClosed; //Close-all control; individual positions are saved below
+    public float[] DrawerOpenFractions; //0 = closed, 1 = fully open, indexed by drawer slot
+    public TableBuilderDrawerContentState[] DrawerContents; //References to objects saved normally in ObjectStates
+}
+
+public class TableBuilderGeometryState //Table Builder generator inputs
+{
+    public float TableWidth = 20f, TableDepth = 20f, SurfaceDepth = 0f, SurfaceThickness = 1f;
+    public float BorderThickness = 3f, BorderHeight = 1f, CornerRadius = 0f, BevelRadius = 0.05f;
+    public bool RoundBothFrontCorners = true, RoundAllCorners;
+    public float WallThickness = 2f, WallHeight = 2f, WallInset = 1f, BelowTop = 1f;
+    public bool HideLegs;
+    public float LegThickness = 2.5f, LegHeight = 13f, LegsRoundness = 0f;
+    public int DrawersFront = 3, DrawersBack = 3, DrawersLeft = 3, DrawersRight = 3; //Explicit 0-32 counts
+    public float DrawerLength = 3.2f, DrawerBottomHeight = 0.6f, DrawerHeight = 1.8f;
+    public int CornerSegments = 12, BevelSegments = 1;
+    public float TextureSize = 0.25f;
+    public bool CloseTextureSeam = true, UseSilhouette = true;
+    public float ProfileDepthScale = 1f;
+    public int MaximumCornerColliderBoxes = 6;
+}
+
+public class TableBuilderDrawerContentState
+{
+    public string GUID; //Object identity, not a second copy of its saved state
+    public int Slot;
+    public Vector3 Position, Rotation, BoundsCenter, BoundsSize; //Relative to the drawer
 }
 
 public class TurnsState
@@ -967,6 +1021,7 @@ Sky_Field
 Sky_Forest
 Sky_Museum
 Sky_Tunnel
+Table_Builder
 Table_Circular
 Table_Custom
 Table_Glass

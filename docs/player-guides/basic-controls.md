@@ -63,10 +63,10 @@ The majority of gameplay within Tabletop Simulator requires you to manipulate ob
 1. Pick up an object by pressing the LMB. Let go to drop it.
 2. While holding an object, you can press the RMB to tap it down.
 3. Flip an object by pressing the F key, MMB, or right clicking on it to bring up the contextual menu and press the 'Flip' option.
-4. Zoom in on a specific object by hovering over it and pressing the ALT key – this works best for cards.
+4. Zoom in on a specific object by hovering over it and pressing the ALT key ÔÇô this works best for cards.
 5. While in ALT Zoom mode, use the middle mouse button to zoom in and out further and the Q & E keys to rotate.
 6. LMB picks up a single object.
-7. To pick up two objects, you can hold one object and hover over a second and ‘right click’ to pick up the second. Keep holding and right click over other objects to keep picking them up.
+7. To pick up two objects, you can hold one object and hover over a second and 'right click' to pick up the second. Keep holding and right click over other objects to keep picking them up.
 8. An easier option is to 'box highlight' around the objects you want to pick up. Hold left click anywhere on the table and around multiple objects. When you let go, all those objects will be highlighted. Pick up one of the objects and all of those that were highlighted will be picked up.
 9. Right clicking on any object will bring up the [Context Menu](context-menu.md).
 

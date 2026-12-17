@@ -3,7 +3,7 @@
 The Text Tool can be used to create permanent, unmoving text. This text cannot be attached to Objects but can be placed "on top of them" if they are locked.
 
 ##Usage
-When you have the Text Tool (`F8`) selected, your pointer will turn into either a T for the 3D pointer or a text caret for the 2D pointer, so you’ll know you are using that menu option. Left-click anywhere on the table and then you can add text to the text box.
+When you have the Text Tool (`F8`) selected, your pointer will turn into either a T for the 3D pointer or a text caret for the 2D pointer, so you'll know you are using that menu option. Left-click anywhere on the table and then you can add text to the text box.
 
 ![Text Tool](/img/text-tool/text.png){: style="display:block; margin:0 auto;"}
 

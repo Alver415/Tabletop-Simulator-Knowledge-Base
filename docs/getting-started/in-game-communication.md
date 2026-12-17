@@ -3,7 +3,15 @@ Tabletop Simulator has both **text chat** and **voice chat** functionality when 
 ##Text Chat
 
 ###Game Chat
-Once you click on Single Player or join a Multiplayer game, you will see a tab called **Game**. The Game tab is used for chatting with anyone currently in your lobby (if multiplayer). When a new message is posted on a tab you aren’t clicked on, it will highlight gold, letting you know there are new messages.
+Once you click on Single Player or join a Multiplayer game, you will see a tab called **Game**. The Game tab is used for chatting with anyone currently in your lobby (if multiplayer). When a new message is posted on a tab you aren't clicked on, it will highlight gold, letting you know there are new messages.
+
+Type `@` in Game chat to see suggestions. Keep typing to narrow the list. Use the arrow keys and Tab, or click a suggestion, to insert it. Enter sends your message. Escape closes the suggestions.
+
+Use a seat color such as `@Red` or a full display name such as `@Alex Smith` to ping a player. Use `@everyone` for the whole table, including spectators, or `@Hearts`, `@Diamonds`, `@Clubs`, `@Spades`, or `@Jokers` for a team. If you are on a team, `@team` pings your teammates. The whole table can read these Game chat messages.
+
+Everyone sees player and seat mentions in the seat color and group mentions in yellow. When someone pings you, the message has a highlighted left edge and background in your history and plays one higher-pitched chat sound, even if you are mentioned several times.
+
+If someone's name is also a seat or group, use double quotes to address the player, as in `@"Red"`. If two people have the same name, use their seat colors to distinguish them.
 
 Any scripting errors or messages **printed** by scripting are displayed in this chat.
 

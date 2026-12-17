@@ -11,7 +11,7 @@ The Gizmo Tool is an advanced feature where you can move, rotate and scale objec
 With any of the Gizmo Tool options selected, left-clicking an object will open the Transform Menu. It shows numerical values for Position, Rotation and Scale.
 
 ###Modifying Transform
-Changing any of the values and pressing enter (or clicking outside of the field) will update that property of the Object. So putting 90 in the X field would rotate the Object 90º on its X axis.
+Changing any of the values and pressing enter (or clicking outside of the field) will update that property of the Object. So putting 90 in the X field would rotate the Object 90┬║ on its X axis.
 
 ###X Y Z
 Objects in 3D space are referred to having 3 axes, with the center of each axis being 0. One direction is positive, the other negative. They are labeled **X**, **Y** and **Z**. If you were an Object, here is how those directions would line up with your default facing:

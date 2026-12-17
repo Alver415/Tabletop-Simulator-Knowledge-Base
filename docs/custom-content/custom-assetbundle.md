@@ -172,10 +172,10 @@ In the example below, the main AssetBundle is the blue capsule and the secondary
 
 ##Best Practices
 * Avoid duplicating large assets like textures and sounds on multiple AssetBundles by using Secondary AssetBundles.
-* Don’t use legacy, mobile, or custom shaders because they will most likely show up as pink on other platforms.
+* Don't use legacy, mobile, or custom shaders because they will most likely show up as pink on other platforms.
 
 ###Texture Import Settings
-* If your textures don’t need transparency, use RGB Compressed DXT1.
+* If your textures don't need transparency, use RGB Compressed DXT1.
 * If your textures need alphas retained, highlight just those textures and change the format to RGBA Compressed DXT5.
 * NEVER use uncompressed textures.
 * Make sure the texture is the size that makes sense for it, but watch out for the size of the texture as that will eat up a lot of space.

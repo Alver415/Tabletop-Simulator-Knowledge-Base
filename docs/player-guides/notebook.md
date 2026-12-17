@@ -1,7 +1,7 @@
 The Notebook is a multi-use booklet which includes the rules of the game, private notes and the ability to delete and create other pages.
 
 ##Default Notebook
-The Notebook starts off as an empty booklet that you can fill up as you’d like. When a game is loaded, the Rules is the default page that is shown first. There are also "tabs" down the left side for each color.
+The Notebook starts off as an empty booklet that you can fill up as you'd like. When a game is loaded, the Rules is the default page that is shown first. There are also "tabs" down the left side for each color.
 
 ![Default Notebook](/img/notebook/default.png){: style="display:block; margin:0 auto;"}
 

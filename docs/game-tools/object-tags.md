@@ -1,4 +1,6 @@
-Tags can be used to govern how objects interact with some of the tools described in this section.
+Tags are named labels that control which objects a zone or snap point interacts with. They are not folders, and they do not change collisions or make objects stack together.
+
+For example, give a hand zone the tag `Player cards` and apply that tag to the cards it should collect. Cards without that tag will be ignored by that hand zone.
 
 
 ## Standard Interaction Rules
@@ -20,25 +22,20 @@ Tags govern interaction between `features` (Zones, Snap-Points, etc.) and `objec
 ---
 
 ## Tagging
-To add a tag to an object or feature, right-click and select the `Tags` menu item.  This will open the Tags window:
+To change an object's tags, right-click it and select **Tags**. The same editor is available for zones and snap points.
 
-![Tags Window](/img/tags/object-tag-ui.png){: style="display:block; margin:0 auto;"}
-
-Clicking on a tag will toggle it being enabled for that object.  The host may add further tags by typing the tag name into the input at the bottom.
-
+* Use **Search** to find a tag, then click its checkbox to apply or remove it.
+* For multiple selected objects, a mixed checkbox means only some of them have that tag. Checking it applies the tag to all selected objects; unchecking it removes the tag from all of them.
+* The host can use **Add Tag** to create a named tag and apply it to the current target.
+* **Manage Tags** opens the host's table-wide tag list. Use **Back** or Escape to return to the target's tags.
+* The **?** in the window header opens this article.
 
 !!!note
-    Only the host may create new tags, but any promoted player may toggle already existing tags.
-
+    Only the host may create or delete tags. Promoted players may apply or remove existing tags, subject to the target's permissions.
 
 ### Snap Point Creation Tags
 
-Editting tags on a lot of snap points would quickly get tedious; instead it is better to set the default snap-point tags:
-
-![Snap-Point Creation Tags](/img/tags/snap-point-tags.png){: style="display:block; margin:0 auto;"}
-
-Whatever tags you select for these will be applied to every snap point created from then on.
-
+Use **Tags** in the Snap tool options to choose the tags for new snap points. These defaults apply to snap points created afterward; they do not change existing snap points. An existing snap point's tags can be edited separately.
 
 ## Object-Object Interactions
 
@@ -67,12 +64,8 @@ end
 
 ## Edit Tags Window
 
-The host has access to the `Edit Tags` window (via `Modding->Tags` in the top toolbar).
+The host can open **Manage Tags** from the Modding menu or from an object's Tags window. Search filters the list of available tags.
 
-![Edit Tags](/img/tags/edit-tags.png){: style="display:block; margin:0 auto;"}
+Hovering over a tag highlights matching objects on the table. If objects were already selected when this view opened, highlighting is limited to that selection. Clicking a tag keeps its matching objects highlighted; clicking it again restores the original selection.
 
-Hovering over a tag in this window will highlight all objects on the table which have that tag, *or*, if you already have objects selected, which of those selected objects have that tag.
-
-Clicking on a tag will set the object selection to the highlighted objects.
-
-You may delete the tag, removing it from *all* objects, by clicking the Delete button.
+The Delete button asks for confirmation, then removes that tag from **all** objects and features that use it. This is a table-wide deletion, unlike unchecking a tag on a single target.

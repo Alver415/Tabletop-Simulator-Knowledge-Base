@@ -18,7 +18,7 @@ Permission Type | What It Allows
 **Contextual** | Accessing an object's context menu.
 **Scaling** | Changing object size.
 **Locking** | Locking/unlocking objects.
-**Flicking** | Using flick tool.
+**Force** | Using the Force tools: Flick, Pull and Spin.
 **Peeking** | Peeking under objects.
 **Nudging** | Using nudge on objects.
 **Painting** | Using vector paint tool.

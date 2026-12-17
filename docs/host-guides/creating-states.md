@@ -45,11 +45,11 @@ Now you will have a single Object which "contains" the others. Hovering your poi
 </center>
 
 ###Rulebook Example
-The rulebook used in our Scythe DLC starts off closed. When you hover over it, you can see it has the States symbol and how many “states” are included. In this case, there are 16 states.
+The rulebook used in our Scythe DLC starts off closed. When you hover over it, you can see it has the States symbol and how many "states" are included. In this case, there are 16 states.
 
 ![Rulebook Example, Closed](/img/creating-states/rulebook-example1.png){: style="display:block; margin:0 auto;"}
 
-After pressing one of the number keys, in this case the 2 key, the book “opens” up into pages 2-3 of the rulebook. Using States is a fantastic way to really theme up your mods and let your creative juices flow!
+After pressing one of the number keys, in this case the 2 key, the book "opens" up into pages 2-3 of the rulebook. Using States is a fantastic way to really theme up your mods and let your creative juices flow!
 
 ![Rulebook Example, Open](/img/creating-states/rulebook-example2.png){: style="display:block; margin:0 auto;"}
 

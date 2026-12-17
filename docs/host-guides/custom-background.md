@@ -1,4 +1,4 @@
-Custom backgrounds are a way to change the theme of the room or game setup you’re having.
+Custom backgrounds are a way to change the theme of the room or game setup you're having.
 
 !!!note "Custom Lighting"
     Custom backgrounds do not change the lighting of the scene, only the backdrop.
@@ -6,7 +6,7 @@ Custom backgrounds are a way to change the theme of the room or game setup you�
     You can adjust the lighting using the [lighting menu](lighting.md).
 
 ##Selecting an Image
-Backgrounds are placed on a sphere, so it’s important to get HDRI Panorama images for the best effect. You can do a search on your browser of choice for “HDRI 3D” and filter your results to only include hi-resolution images. Best size images are around 4k.
+Backgrounds are placed on a sphere, so it's important to get HDRI Panorama images for the best effect. You can do a search on your browser of choice for "HDRI 3D" and filter your results to only include hi-resolution images. Best size images are around 4k.
 
 !!!warning
     If you use an image 8k or more, you will most likely crash the game and any others who may not have a strong enough computer, so use best practices when choosing your images.
@@ -35,7 +35,7 @@ After submitting your change, you will be left with your custom background in us
     If you are unsure, "Museum" is always a good basic, even lighting scheme to use.
 
 !!!tip "Image Selection"
-    If you choose an HDRI 3D image, it will look like your table is in the middle of it all. If you use a regular image, you may see a seam in the middle of it as you spin around and it doesn’t look as nice or clear. Remember to press **P** to change your perspective if you want to see what the sky and ground looks like. Then press **P** twice to go back to the default perspective.
+    If you choose an HDRI 3D image, it will look like your table is in the middle of it all. If you use a regular image, you may see a seam in the middle of it as you spin around and it doesn't look as nice or clear. Remember to press **P** to change your perspective if you want to see what the sky and ground looks like. Then press **P** twice to go back to the default perspective.
 
 
 

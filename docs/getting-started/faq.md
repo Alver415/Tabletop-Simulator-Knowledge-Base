@@ -1,5 +1,9 @@
 Please find answers to some common questions regarding Tabletop Simulator.
 
+## How do I host a dedicated server?
+
+Follow the [Dedicated Server Quick Start](../host-guides/dedicated-server.md) to set up the host tokens, start a private table on Windows or Linux, and invite players.
+
 ##What is VR Support like?
 VR Support exists for HTC Vive + Oculus Rift, with Windows Mixed Reality possibly also being functional. Some features are still being ported, but the game is very playable in VR currently. It continues to be worked on and will improve in the future.
 
@@ -29,9 +33,9 @@ Is your friend able to see models/images in-game and you are not? It is probably
 Tabletop Simulator keeps a copy of the game assets you download on your computer so that the next time you need them, you don't have to download them again. It is possible your friend has a copy of them saved locally, then the source went down before you could get a copy. If possible, your friend might be able to [send you those files](../custom-content/asset-importing.md#cached-files).
 
 ##When is the next sale?
-We don’t give sales info in advance, but as Tabletop Simulator is available at a few reputable [**distributors**](http://berserk-games.com/buy/), it goes on sale quite frequently. Be sure to follow us on [Twitter](https://twitter.com/berserkgames) and [Facebook](https://www.facebook.com/tabletopsimulator) to get the latest updates!
+We don't give sales info in advance, but as Tabletop Simulator is available at a few reputable distributors, including [**Steam**](https://store.steampowered.com/app/286160/), it goes on sale quite frequently. Be sure to follow us on [Twitter](https://twitter.com/berserkgames) and [Facebook](https://www.facebook.com/tabletopsimulator) to get the latest updates!
 
-##Why can’t I purchase more 4-packs for my family and friends?
+##Why can't I purchase more 4-packs for my family and friends?
 We're very glad you want to share the game with others! However this is completely out of our control as this is a Steam limitation. Steam does not allow you to purchase a 4-pack if you already own Tabletop Simulator. This is to prevent the reselling of keys on grey market sites.
 
 ---

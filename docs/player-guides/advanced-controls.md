@@ -4,6 +4,12 @@ You can read about the basic controls and movement [here](basic-controls.md).
 
 !!!tip "Many of these controls can be changed in the Settings menu."
 
+## Game Keys
+
+A game can define its own shortcuts, such as drawing a starting hand. Open **Game Options → Game Keys** to see the actions provided by the current game and assign keys to them. Each player chooses their own bindings for that game.
+
+Mod authors can register an action from Lua with `addHotkey`.
+
 ##Keys
 
 ###Scale (+/-) {: #scale }

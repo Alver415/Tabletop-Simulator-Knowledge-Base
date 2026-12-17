@@ -22,10 +22,10 @@ To ban a player via the chat, just type `/ban NAME`.
 ###As Member
 If you are joining multiplayer games but want to avoid individuals and their servers, you have a few options available.
 
-!!!info "If someone from your block list joins a game you’re in or you join a server and someone you have blocked is in it, a warning message will pop up."
+!!!info "If someone from your block list joins a game you're in or you join a server and someone you have blocked is in it, a warning message will pop up."
 
 ####Via Server Browser
-If you right click on a server in the Server Browser, you have the option to block the host. This is good if you find offensive server names or a host you didn’t like playing with.
+If you right click on a server in the Server Browser, you have the option to block the host. This is good if you find offensive server names or a host you didn't like playing with.
 
 ---
 
@@ -34,7 +34,7 @@ If you right click on a server in the Server Browser, you have the option to blo
 Using Steam Name and SteamID, you can manually block any individual.
 
 !!!tip "Locating SteamID"
-    To find players’ info, go to your Steam app and click on View -> Players and view either the Current Game or Recent Games. If you remember their name, you can sort by name or by the last time you played with them. If their profile shows a username in place of numbers, you can go to any Steam ID converter to locate their Steam 64 ID.
+    To find players' info, go to your Steam app and click on View -> Players and view either the Current Game or Recent Games. If you remember their name, you can sort by name or by the last time you played with them. If their profile shows a username in place of numbers, you can go to any Steam ID converter to locate their Steam 64 ID.
 
 ####Via Configuration Menu
 Add their name and Steam ID and  click BLOCK to your Blocked menu.
@@ -42,7 +42,7 @@ Add their name and Steam ID and  click BLOCK to your Blocked menu.
 ####Via JSON Edit
 You can also manually add people to your Block list by editing the Blocklist.json. If you do not have a BlockList.json in your `Documents/My Games/Tabletop Simulator` folder (see also [Save Game Data Location](../getting-started/technical-info.md#save-game-data-location)), just create one and save it. Once you have their name and ID, open up the Blocklist.json file and input the following:
 
-> “Name”: “Steam Name”,
-“SteamID”: “123456200220000”
+> "Name": "Steam Name",
+"SteamID": "123456200220000"
 
 ---

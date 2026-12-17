@@ -79,7 +79,7 @@ nav:
     - Drawing Tool: game-tools/drawing-tools.md
     - Zone Tools: game-tools/zone-tools.md
     - Line Tool: game-tools/line-tool.md
-    - Flick Tool: game-tools/flick-tool.md
+    - Force Tools: game-tools/flick-tool.md
     - Joint Tool: game-tools/joint-tool.md
     - Text Tool: game-tools/text-tool.md
     - Gizmo Tool: game-tools/gizmo-tool.md
@@ -99,6 +99,7 @@ nav:
     - Notes (on-screen): player-guides/notes.md
     - Teams: player-guides/teams.md
   - Host Guides:
+    - Dedicated Server Quick Start: host-guides/dedicated-server.md
     - Creating States: host-guides/creating-states.md
     - Custom Background: host-guides/custom-background.md
     - Lighting: host-guides/lighting.md

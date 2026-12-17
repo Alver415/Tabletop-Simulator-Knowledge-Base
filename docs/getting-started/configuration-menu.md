@@ -41,7 +41,7 @@ This is where you can change your keybinds. Most options are available, but curr
 ##Interface
 In this tab, you can choose which menu items you want visible on screen. This is good when you want a clean game without all the menu options or when streaming. To remove the entire UI, you can press F11. Keep in mind doing it this way, you will not be able to see tooltips or the contextual menu.
 
-You can also choose which pointer you’d prefer to play with. The default is the 2D pointer which is a hardware pointer so it isn’t tied to the FPS the game is running at (great for lower end systems). If you prefer to choose the 3D Pointer, you can do so here. Other players will only see the 3D pointer regardless of which pointer you choose.
+You can also choose which pointer you'd prefer to play with. The default is the 2D pointer which is a hardware pointer so it isn't tied to the FPS the game is running at (great for lower end systems). If you prefer to choose the 3D Pointer, you can do so here. Other players will only see the 3D pointer regardless of which pointer you choose.
 
 ![Interface Tab](/img/configuration-menu/interface.png){: style="display:block; margin:0 auto;"}
 

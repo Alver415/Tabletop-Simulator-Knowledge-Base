@@ -12,6 +12,7 @@ In-game, navigate to the top of your screen and select **Objects > Components > 
 Setting Name | Description
 -- | --
 Image | The image that will be used to create the token.
+Back Image | Optional image for the reverse side. If blank, the front image is used. Prepare matching front and back artwork beforehand; only the front image determines the token's shape and collider.
 Thickness | How thick, in in-game units (about an inch), the token is.
 Merge Distance | How accurate the "cutout" of transparency is performed.
 Stackable | If this token can form a stack with others of the same type.
